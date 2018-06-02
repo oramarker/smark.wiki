@@ -11,15 +11,15 @@ Supported Task List:
 
 ![taskList](https://github.com/oramarker/smark/blob/master/doc/images/taskList.png)
 
-Preview CSV/SQL autocompletion:
+Preview CSV/SQL Autocompletion:
 
 ![previewCSV](https://github.com/oramarker/smark/blob/master/doc/images/previewCSV.png)
 
-SQL transformation
+SQL Transformation:
 
-![sqlTransformation](https://github.com/oramarker/smark/blob/master/doc/images/editSQL.png)
+![sqlTransformation](https://github.com/oramarker/smark/blob/master/doc/images/SQLTransformation.png)
 
-Scalar SQL to var:
+Save scalar SQL result to variable:
 
 ![scalarSQL](https://github.com/oramarker/smark/blob/master/doc/images/sqlVar.png)
 
@@ -27,7 +27,7 @@ SQL Autocompletion with User Defined Function:
 
 ![sqlautoUDF](https://github.com/oramarker/smark/blob/master/doc/images/autoCopletionUDF.png)
 
-SQL autocompletion with context variables:
+SQL Autocompletion with Context Variables:
 
 ![sqlAutoWithVar](https://github.com/oramarker/smark/blob/master/doc/images/autoComplettionVar.png)
 
