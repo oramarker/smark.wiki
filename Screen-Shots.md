@@ -1,3 +1,7 @@
+Main Screen:
+
+![main](https://github.com/oramarker/smark/blob/master/doc/images/main.png)
+
 Create New Application:
 
 ![new app](https://github.com/oramarker/smark/blob/master/doc/images/createNewApp.png)
