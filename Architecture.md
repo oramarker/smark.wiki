@@ -3,6 +3,7 @@ Here is smark builder and application architecture diagram:
 ![smarkArchitecture](https://github.com/oramarker/smark/blob/master/doc/images/smark_architecture.png)
 
 
+## Smark Application
 A smark application consists of tasks,each task is responsible for either data loading , transforming or persistence. All task configurations are defined in a application XML, the XML is generated from smark builder application, Smark application builder also generates a corresponding task class which allows developers to customize or override the default task behavours.
 
 When smark application starts to run, it loads the XML in and gets a list of task specifications and creates a list of tasks, task executor is responsible to execute the task, developer could provide customized task executor based on business needs, a default task executor is provided to execute tasks with the defined order.
